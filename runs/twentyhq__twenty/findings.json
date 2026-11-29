@@ -1,0 +1,14 @@
+{
+  "repo": "twentyhq/twenty",
+  "repo_url": "https://github.com/twentyhq/twenty",
+  "docs_folder": "packages/twenty-docs/user-guide",
+  "window": {
+    "kind": "commit",
+    "base": "1cd3d7edab43a4a9d39e13c02dcac37037667356",
+    "head": "5377e23e7c66c2c3512e9b2f2d4b40f62a025d49"
+  },
+  "docs_ref": "abf590a5544a14582c87c6e6b4d97a90aab36e64",
+  "generated_at": "2026-11-29T06:13:46+00:00",
+  "notes": [],
+  "findings": []
+}

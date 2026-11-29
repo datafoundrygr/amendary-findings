@@ -1,0 +1,14 @@
+{
+  "repo": "immich-app/immich",
+  "repo_url": "https://github.com/immich-app/immich",
+  "docs_folder": "docs/docs",
+  "window": {
+    "kind": "commit",
+    "base": "051d87df49d323463d32170c1e9443c46f33c3ce",
+    "head": "5372d5ef19eb3ee3eddf8002ba404e99cdfe330e"
+  },
+  "docs_ref": "2998cfc4a802831abd3d8a2ccb422a570184f672",
+  "generated_at": "2026-11-29T06:23:07+00:00",
+  "notes": [],
+  "findings": []
+}

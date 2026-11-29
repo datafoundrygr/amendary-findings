@@ -1,0 +1,14 @@
+{
+  "repo": "paperless-ngx/paperless-ngx",
+  "repo_url": "https://github.com/paperless-ngx/paperless-ngx",
+  "docs_folder": "docs",
+  "window": {
+    "kind": "commit",
+    "base": "19fdc3b815cdcaf0ad869557c45c27ef7d2215b3",
+    "head": "53d9aa34a1dac2a85f3f7b1f1aef4acc63a93508"
+  },
+  "docs_ref": "0cb56c49bbcabe0a49c168dbe2859aaec014e7e4",
+  "generated_at": "2026-11-29T05:53:16+00:00",
+  "notes": [],
+  "findings": []
+}

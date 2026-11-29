@@ -1,0 +1,14 @@
+{
+  "repo": "formbricks/formbricks",
+  "repo_url": "https://github.com/formbricks/formbricks",
+  "docs_folder": "docs/platform",
+  "window": {
+    "kind": "commit",
+    "base": "5f1768696455f9b34c655bebbad552a1cdcc53c7",
+    "head": "871e1a4dd00a14fd4ae6c244141b079de9279cdf"
+  },
+  "docs_ref": "8244052b68fa995a38c4d41d20ee99d0f2e55522",
+  "generated_at": "2026-11-29T05:57:58+00:00",
+  "notes": [],
+  "findings": []
+}

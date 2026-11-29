@@ -1,0 +1,14 @@
+{
+  "repo": "documenso/documenso",
+  "repo_url": "https://github.com/documenso/documenso",
+  "docs_folder": "apps/docs/content/docs/users",
+  "window": {
+    "kind": "commit",
+    "base": "39ae85483ae0941b7b273bc0270d9687ff42f8fb",
+    "head": "a1d4bec1430a937395db9a4aae28979cd71c2831"
+  },
+  "docs_ref": "3cfdf7f7648117846d7a78b9b37be19641ba8e0d",
+  "generated_at": "2026-11-29T06:27:57+00:00",
+  "notes": [],
+  "findings": []
+}

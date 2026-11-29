@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "repo": "formbricks/formbricks",
+  "repo_url": "https://github.com/formbricks/formbricks",
+  "docs_folder": "docs/platform",
+  "default_branch": "main",
+  "window": {
+    "kind": "commit",
+    "base": "5f1768696455f9b34c655bebbad552a1cdcc53c7",
+    "head": "871e1a4dd00a14fd4ae6c244141b079de9279cdf"
+  },
+  "docs_ref": "8244052b68fa995a38c4d41d20ee99d0f2e55522",
+  "docs_ref_source": "default branch head at run start",
+  "command": "uv run python scripts/public_findings.py --yes --repo formbricks/formbricks --commit 871e1a4dd00a14fd4ae6c244141b079de9279cdf --max-units 40 --max-pages 150 --fallback-commits 30 --max-usd 4.0",
+  "rerun_command": "uv run python scripts/public_findings.py --repo formbricks/formbricks --docs-ref 8244052b68fa995a38c4d41d20ee99d0f2e55522 --yes --commit 871e1a4dd00a14fd4ae6c244141b079de9279cdf",
+  "amendary": {
+    "git_sha": "9acfaaac97c31a5f23d26610f30bd504024b720b",
+    "dirty": true
+  },
+  "models": {
+    "summary": "claude-sonnet-5-5",
+    "claim_extraction": "claude-sonnet-5-5",
+    "matcher": "claude-haiku-5-5",
+    "drafter": "claude-sonnet-5-5",
+    "content_review": "claude-sonnet-5-5"
+  },
+  "models_billed": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "prompt_versions": {
+    "PROMPT_VERSION": "2026-11-29.1",
+    "FULL_EVIDENCE_VERSION": "2026-10-11.1"
+  },
+  "limits": {
+    "max_units": 40,
+    "max_pages": 150,
+    "max_usd": 4.0,
+    "fallback_commits": 30,
+    "flag_confidence_threshold": 0.7
+  },
+  "started_at": "2026-11-29T05:53:16+00:00",
+  "finished_at": "2026-11-29T05:57:58+00:00",
+  "spend_usd": 0.8393,
+  "pages_read": [
+    "docs/platform/accessibility.mdx",
+    "docs/platform/changelog.mdx",
+    "docs/platform/features/ai-features.mdx",
+    "docs/platform/features/contacts.mdx",
+    "docs/platform/features/email-customization.mdx",
+    "docs/platform/features/integrations/activepieces.mdx",
+    "docs/platform/features/integrations/airtable.mdx",
+    "docs/platform/features/integrations/attio.mdx",
+    "docs/platform/features/integrations/google-sheets.mdx",
+    "docs/platform/features/integrations/hubspot.mdx",
+    "docs/platform/features/integrations/make.mdx",
+    "docs/platform/features/integrations/n8n.mdx",
+    "docs/platform/features/integrations/notion.mdx",
+    "docs/platform/features/integrations/overview.mdx",
+    "docs/platform/features/integrations/salesforce.mdx",
+    "docs/platform/features/integrations/slack.mdx",
+    "docs/platform/features/integrations/webhooks.mdx",
+    "docs/platform/features/integrations/wordpress.mdx",
+    "docs/platform/features/integrations/zapier.mdx",
+    "docs/platform/features/styling-theme.mdx",
+    "docs/platform/features/user-management.mdx",
+    "docs/platform/features/user-management/invite-members.mdx",
+    "docs/platform/features/user-management/organizations-and-roles.mdx",
+    "docs/platform/features/user-management/teams-and-roles.mdx",
+    "docs/platform/features/user-management/two-factor-auth.mdx",
+    "docs/platform/introduction.mdx",
+    "docs/platform/mcp/overview.mdx",
+    "docs/platform/mcp/setup.mdx",
+    "docs/platform/open-source.mdx",
+    "docs/platform/what-is-formbricks.mdx"
+  ],
+  "pages_without_claims": [],
+  "notes": [],
+  "units": [
+    {
+      "commit_sha": "871e1a4dd00a14fd4ae6c244141b079de9279cdf",
+      "commit_title": "chore: Rename authorized apps -> MCP (#9140)",
+      "status": "drafted",
+      "detail": ""
+    }
+  ],
+  "units_drafted": 1,
+  "items": [
+    {
+      "outcome": "held",
+      "commit_sha": "871e1a4dd00a14fd4ae6c244141b079de9279cdf",
+      "commit_title": "chore: Rename authorized apps -> MCP (#9140)",
+      "doc_path": "docs/platform/mcp/overview.mdx",
+      "reason": "region finding held: ['drops_value', 'removes_content']",
+      "details": {
+        "region_anchor": "Grants",
+        "revised_markdown": "### Grants\n\nWhat you allow a client is stored by Formbricks as its **grant**: an access level for each permission —\n**No access**, **Read** or **Write** — where Write also lets the client read and delete. When you click\n**Allow**, the grant gives each permission the level of the scope the client asked for: approve\n`surveys:write` and Surveys, Creatives and Survey styling are at Write. Each permission belongs to the scope\ngroup of its category: Surveys, Creatives and Survey styling to `surveys`; Responses and Tags to\n`responses`; Workflows and Workflow runs to `workflows`; Charts and Dashboards to `dashboards`; Feedback\nrecords and Feedback datasets to `feedbackRecords`; Contacts, Contact attributes, Segments and Action classes\n(the Audience category) to `audience`. Workflow runs, Feedback datasets and the four Audience permissions only\noffer Read. Some tools need a second permission because they return its data: `list_contacts` and\n`list_segments` need Contact attributes: Read (contacts carry their attribute values, and segment filters name\nthem). The consent screen shows these as hints. `get_workflow_run` needs only Workflow runs: Read, but leaves\nout a run's trigger payload, data and step inputs and outputs, which carry respondents' answers, unless the\ngrant also gives Responses: Read. `run_test` leaves the same fields out of the test run it returns. A chart definition needs Charts: Read alone; only chart numbers need\nFeedback records: Read too. A response's contact id and tags are response data; only the contact's\n`userId` needs Contacts and Contact attributes: Read, and comes back as `null` without them.\n\nYou can change a client's grant at any time with **Edit** under **Settings → Account → MCP**\n(see [Manage and revoke access](/platform/mcp/setup#manage-and-revoke-access)). The change applies from\nthe client's next tool call, without reconnecting.",
+        "confidence": 0.85,
+        "hold_reasons": [
+          "drops_value",
+          "removes_content"
+        ]
+      },
+      "in_findings": false,
+      "discard_reason": null
+    }
+  ],
+  "counts": {
+    "kept": 0,
+    "held": 1,
+    "dropped_by_keep_rule": 0,
+    "drafter_found_nothing": 0,
+    "error": 0
+  },
+  "findings_count": 0
+}

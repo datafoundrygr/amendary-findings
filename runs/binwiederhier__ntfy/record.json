@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "repo": "binwiederhier/ntfy",
+  "repo_url": "https://github.com/binwiederhier/ntfy",
+  "docs_folder": "docs",
+  "default_branch": "main",
+  "window": {
+    "kind": "commit",
+    "base": "2ad0802b65d6b6c005d58eda238f1fbf5d410ac4",
+    "head": "eed233a793baa67925744256d06481f84e8ea122"
+  },
+  "docs_ref": "f2a23b1d3838372b70a6cadb0f0c236775d11269",
+  "docs_ref_source": "default branch head at run start",
+  "command": "uv run python scripts/public_findings.py --yes --repo binwiederhier/ntfy --commit eed233a793baa67925744256d06481f84e8ea122 --max-units 40 --max-pages 150 --fallback-commits 30 --max-usd 4.0",
+  "rerun_command": "uv run python scripts/public_findings.py --repo binwiederhier/ntfy --docs-ref f2a23b1d3838372b70a6cadb0f0c236775d11269 --yes --commit eed233a793baa67925744256d06481f84e8ea122",
+  "amendary": {
+    "git_sha": "9acfaaac97c31a5f23d26610f30bd504024b720b",
+    "dirty": true
+  },
+  "models": {
+    "summary": "claude-sonnet-5-5",
+    "claim_extraction": "claude-sonnet-5-5",
+    "matcher": "claude-haiku-5-5",
+    "drafter": "claude-sonnet-5-5",
+    "content_review": "claude-sonnet-5-5"
+  },
+  "models_billed": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "prompt_versions": {
+    "PROMPT_VERSION": "2026-11-29.1",
+    "FULL_EVIDENCE_VERSION": "2026-10-11.1"
+  },
+  "limits": {
+    "max_units": 40,
+    "max_pages": 150,
+    "max_usd": 4.0,
+    "fallback_commits": 30,
+    "flag_confidence_threshold": 0.7
+  },
+  "started_at": "2026-11-29T06:30:12+00:00",
+  "finished_at": "2026-11-29T06:34:12+00:00",
+  "spend_usd": 1.1759,
+  "pages_read": [
+    "docs/ai-policy.md",
+    "docs/config.md",
+    "docs/contact.md",
+    "docs/contributing.md",
+    "docs/deprecations.md",
+    "docs/develop.md",
+    "docs/emojis.md",
+    "docs/examples.md",
+    "docs/faq.md",
+    "docs/index.md",
+    "docs/install.md",
+    "docs/integrations.md",
+    "docs/known-issues.md",
+    "docs/privacy.md",
+    "docs/publish.md",
+    "docs/publish/template-functions.md",
+    "docs/subscribe/api.md",
+    "docs/subscribe/cli.md",
+    "docs/subscribe/phone.md",
+    "docs/subscribe/pwa.md",
+    "docs/subscribe/web.md",
+    "docs/terms.md",
+    "docs/troubleshooting.md"
+  ],
+  "pages_without_claims": [],
+  "notes": [],
+  "units": [
+    {
+      "commit_sha": "eed233a793baa67925744256d06481f84e8ea122",
+      "commit_title": "Double requests/sec limit; update docs",
+      "status": "drafted",
+      "detail": ""
+    }
+  ],
+  "units_drafted": 1,
+  "items": [
+    {
+      "outcome": "drafter_found_nothing",
+      "commit_sha": "eed233a793baa67925744256d06481f84e8ea122",
+      "commit_title": "Double requests/sec limit; update docs",
+      "doc_path": "docs/config.md",
+      "reason": "drafter found nothing",
+      "details": {
+        "is_relevant": false,
+        "confidence": 0.95,
+        "drafter_output": {
+          "stale_quote": null,
+          "suggested_edit": null,
+          "edit_kind": "replace",
+          "findings": []
+        }
+      },
+      "in_findings": false,
+      "discard_reason": null
+    },
+    {
+      "outcome": "dropped_by_keep_rule",
+      "commit_sha": "eed233a793baa67925744256d06481f84e8ea122",
+      "commit_title": "Double requests/sec limit; update docs",
+      "doc_path": "docs/faq.md",
+      "reason": "not a grounded value replacement",
+      "details": {
+        "region_anchor": "If topic names are public, could I not just brute force them?",
+        "revised_markdown": "## If topic names are public, could I not just brute force them?\nIf you don't have [ACLs set up](config.md#access-control), the topic name is your password, it says so everywhere. If you\nchoose a easy-to-guess/dumb topic name, people will be able to guess it. If you choose a randomly generated topic name,\nthe topic is as good as a good password.\n\nAs for brute forcing: It's not possible to brute force a ntfy server for very long, as you'll get quickly rate limited.\nIn the default configuration, you'll be able to do 60 requests as a burst, and then 1 request per 5 seconds. Assuming you\nchoose a random 10 digit topic name using only A-Z, a-z, 0-9, _ and -, there are 64^10 possible topic names. Even if you\ncould do hundreds of requests per seconds (which you cannot), it would take many years to brute force a topic name.\n\nFor ntfy.sh, there are additional protections in place which will ban your IP pretty quickly. If you think you have\nbeen banned from ntfy.sh, you can check at [am-i-banned.ntfy.sh](https://am-i-banned.ntfy.sh/).",
+        "confidence": 0.95,
+        "old_text": "As for brute forcing: It's not possible to brute force a ntfy server for very long, as you'll get quickly rate limited.\nIn the default configuration, you'll be able to do 60 requests as a burst, and then 1 request per 10 seconds. Assuming you\nchoose a random 10 digit topic name using only A-Z, a-z, 0-9, _ and -, there are 64^10 possible topic names. Even if you\ncould do hundreds of requests per seconds (which you cannot), it would take many years to brute force a topic name.",
+        "new_text": "As for brute forcing: It's not possible to brute force a ntfy server for very long, as you'll get quickly rate limited.\nIn the default configuration, you'll be able to do 60 requests as a burst, and then 1 request per 5 seconds. Assuming you\nchoose a random 10 digit topic name using only A-Z, a-z, 0-9, _ and -, there are 64^10 possible topic names. Even if you\ncould do hundreds of requests per seconds (which you cannot), it would take many years to brute force a topic name.",
+        "values_only_in_old": [],
+        "values_only_in_new": [
+          "5"
+        ]
+      },
+      "in_findings": false,
+      "discard_reason": null
+    }
+  ],
+  "counts": {
+    "kept": 0,
+    "held": 0,
+    "dropped_by_keep_rule": 1,
+    "drafter_found_nothing": 1,
+    "error": 0
+  },
+  "findings_count": 0
+}

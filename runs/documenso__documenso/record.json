@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "repo": "documenso/documenso",
+  "repo_url": "https://github.com/documenso/documenso",
+  "docs_folder": "apps/docs/content/docs/users",
+  "default_branch": "main",
+  "window": {
+    "kind": "commit",
+    "base": "39ae85483ae0941b7b273bc0270d9687ff42f8fb",
+    "head": "a1d4bec1430a937395db9a4aae28979cd71c2831"
+  },
+  "docs_ref": "3cfdf7f7648117846d7a78b9b37be19641ba8e0d",
+  "docs_ref_source": "default branch head at run start",
+  "command": "uv run python scripts/public_findings.py --yes --repo documenso/documenso --commit a1d4bec1430a937395db9a4aae28979cd71c2831 --max-units 40 --max-pages 150 --fallback-commits 30 --max-usd 4.0",
+  "rerun_command": "uv run python scripts/public_findings.py --repo documenso/documenso --docs-ref 3cfdf7f7648117846d7a78b9b37be19641ba8e0d --yes --commit a1d4bec1430a937395db9a4aae28979cd71c2831",
+  "amendary": {
+    "git_sha": "9acfaaac97c31a5f23d26610f30bd504024b720b",
+    "dirty": true
+  },
+  "models": {
+    "summary": "claude-sonnet-5-5",
+    "claim_extraction": "claude-sonnet-5-5",
+    "matcher": "claude-haiku-5-5",
+    "drafter": "claude-sonnet-5-5",
+    "content_review": "claude-sonnet-5-5"
+  },
+  "models_billed": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "prompt_versions": {
+    "PROMPT_VERSION": "2026-11-29.1",
+    "FULL_EVIDENCE_VERSION": "2026-10-11.1"
+  },
+  "limits": {
+    "max_units": 40,
+    "max_pages": 150,
+    "max_usd": 4.0,
+    "fallback_commits": 30,
+    "flag_confidence_threshold": 0.7
+  },
+  "started_at": "2026-11-29T06:23:08+00:00",
+  "finished_at": "2026-11-29T06:27:57+00:00",
+  "spend_usd": 0.8054,
+  "pages_read": [
+    "apps/docs/content/docs/users/documents/add-fields.mdx",
+    "apps/docs/content/docs/users/documents/add-recipients.mdx",
+    "apps/docs/content/docs/users/documents/advanced/ai-detection.mdx",
+    "apps/docs/content/docs/users/documents/advanced/default-recipients.mdx",
+    "apps/docs/content/docs/users/documents/advanced/document-visibility.mdx",
+    "apps/docs/content/docs/users/documents/advanced/index.mdx",
+    "apps/docs/content/docs/users/documents/advanced/pdf-placeholders.mdx",
+    "apps/docs/content/docs/users/documents/advanced/recipient-expiration.mdx",
+    "apps/docs/content/docs/users/documents/advanced/signing-reminders.mdx",
+    "apps/docs/content/docs/users/documents/direct-links.mdx",
+    "apps/docs/content/docs/users/documents/index.mdx",
+    "apps/docs/content/docs/users/documents/send.mdx",
+    "apps/docs/content/docs/users/documents/upload.mdx",
+    "apps/docs/content/docs/users/getting-started/create-account.mdx",
+    "apps/docs/content/docs/users/getting-started/index.mdx",
+    "apps/docs/content/docs/users/getting-started/send-first-document.mdx",
+    "apps/docs/content/docs/users/index.mdx",
+    "apps/docs/content/docs/users/organisations/billing.mdx",
+    "apps/docs/content/docs/users/organisations/create-team.mdx",
+    "apps/docs/content/docs/users/organisations/email-domains.mdx",
+    "apps/docs/content/docs/users/organisations/groups.mdx",
+    "apps/docs/content/docs/users/organisations/index.mdx",
+    "apps/docs/content/docs/users/organisations/members.mdx",
+    "apps/docs/content/docs/users/organisations/overview.mdx",
+    "apps/docs/content/docs/users/organisations/preferences/branding.mdx",
+    "apps/docs/content/docs/users/organisations/preferences/document.mdx",
+    "apps/docs/content/docs/users/organisations/preferences/email.mdx",
+    "apps/docs/content/docs/users/organisations/preferences/index.mdx",
+    "apps/docs/content/docs/users/organisations/single-sign-on/configuration.mdx",
+    "apps/docs/content/docs/users/organisations/single-sign-on/index.mdx",
+    "apps/docs/content/docs/users/organisations/single-sign-on/microsoft-entra-id.mdx",
+    "apps/docs/content/docs/users/settings/api-tokens.mdx",
+    "apps/docs/content/docs/users/settings/delete-account.mdx",
+    "apps/docs/content/docs/users/settings/index.mdx",
+    "apps/docs/content/docs/users/settings/profile.mdx",
+    "apps/docs/content/docs/users/settings/public-profile.mdx",
+    "apps/docs/content/docs/users/settings/security.mdx",
+    "apps/docs/content/docs/users/settings/sessions.mdx",
+    "apps/docs/content/docs/users/templates/create.mdx",
+    "apps/docs/content/docs/users/templates/index.mdx",
+    "apps/docs/content/docs/users/templates/organisation-templates.mdx",
+    "apps/docs/content/docs/users/templates/use.mdx"
+  ],
+  "pages_without_claims": [],
+  "notes": [],
+  "units": [
+    {
+      "commit_sha": "a1d4bec1430a937395db9a4aae28979cd71c2831",
+      "commit_title": "fix: accept owner-password protected pdfs (#3396)",
+      "status": "drafted",
+      "detail": ""
+    }
+  ],
+  "units_drafted": 1,
+  "items": [
+    {
+      "outcome": "held",
+      "commit_sha": "a1d4bec1430a937395db9a4aae28979cd71c2831",
+      "commit_title": "fix: accept owner-password protected pdfs (#3396)",
+      "doc_path": "apps/docs/content/docs/users/documents/upload.mdx",
+      "reason": "region finding held: ['removes_content', 'addition']",
+      "details": {
+        "region_anchor": "Limitations",
+        "revised_markdown": "## Limitations\n\n| Limitation              | Value                               |\n| ----------------------- | ----------------------------------- |\n| Supported formats       | PDF, DOCX                           |\n| Maximum file size       | 50MB (configurable for self-hosted) |\n| Encrypted PDFs          | Supported if no password is required to open them (protection is removed on upload) |\n| Password-protected PDFs | Not supported                       |\n| Legacy `.doc` files     | Not supported (convert to DOCX)     |\n\n<Callout type=\"warn\">\n  Documenso does not support PDF files that require a password to open. Remove the password before\n  uploading. Encrypted PDFs that open without a password are decrypted automatically on upload.\n</Callout>",
+        "confidence": 0.93,
+        "hold_reasons": [
+          "removes_content",
+          "addition"
+        ]
+      },
+      "in_findings": false,
+      "discard_reason": null
+    },
+    {
+      "outcome": "held",
+      "commit_sha": "a1d4bec1430a937395db9a4aae28979cd71c2831",
+      "commit_title": "fix: accept owner-password protected pdfs (#3396)",
+      "doc_path": "apps/docs/content/docs/users/documents/upload.mdx",
+      "reason": "region finding held: ['plan_failed']",
+      "details": {
+        "region_anchor": "Troubleshooting",
+        "revised_markdown": "## Troubleshooting\n\n<Accordions type=\"multiple\">\n  <Accordion title=\"File is larger than 50MB\">\n    Reduce the file size before uploading:\n\n    - Compress images within the document\n    - Remove unnecessary pages\n    - Use a PDF compression tool (for PDFs) or save with images downsampled (for DOCX)\n\n  </Accordion>\n\n<Accordion title=\"Only PDF and DOCX files are allowed\">\n  Documenso accepts PDF and DOCX. For other formats (`.doc`, `.odt`, `.rtf`, etc.), export to PDF\n  from your editor (Word, Google Docs, Pages) and upload the PDF.\n\nIf you are self-hosted and DOCX is rejected, the [document conversion\nservice](/docs/self-hosting/configuration/advanced/document-conversion) is not configured on your\ninstance.\n\n</Accordion>\n\n<Accordion title=\"DOCX upload fails with a conversion error\">\n  The document conversion service was reachable but could not convert the file. Common causes:\n\n- The `.docx` file is corrupted. Open it in Word, save a new copy, and try again.\n- The file uses very unusual fonts or embedded objects that LibreOffice cannot render.\n- The file is unusually large or complex and exceeded the conversion timeout.\n\nIf the problem persists, export the document to PDF from Word and upload the PDF directly.\n\n</Accordion>\n\n<Accordion title=\"DOCX upload fails with 'conversion service unavailable'\">\n  The document conversion service is down or temporarily unreachable. Try again in a minute. If you\n  self-host, check the [document conversion\n  service](/docs/self-hosting/configuration/advanced/document-conversion) logs.\n</Accordion>\n\n<Accordion title=\"The file is not a valid PDF or is password protected\">\n  The PDF requires a password to open, or the file is not a valid PDF. Open it in a PDF reader, remove the password, and save a new copy.\n</Accordion>\n\n  <Accordion title=\"You have reached your document limit\">\n    Your plan has a monthly document limit. Options:\n\n    - Wait until your limit resets next month\n    - Upgrade to a higher plan\n    - Delete unused draft documents (this does not restore quota)\n\n  </Accordion>\n\n  <Accordion title=\"Upload fails with no error message\">\n    Check that:\n\n    - Your internet connection is stable\n    - The file is a valid PDF (try opening it in a PDF reader)\n    - The file is not corrupted\n\n  </Accordion>\n</Accordions>",
+        "confidence": 0.9,
+        "hold_reasons": [
+          "plan_failed"
+        ]
+      },
+      "in_findings": false,
+      "discard_reason": null
+    }
+  ],
+  "counts": {
+    "kept": 0,
+    "held": 2,
+    "dropped_by_keep_rule": 0,
+    "drafter_found_nothing": 0,
+    "error": 0
+  },
+  "findings_count": 0
+}

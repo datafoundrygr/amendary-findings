@@ -1,0 +1,14 @@
+{
+  "repo": "binwiederhier/ntfy",
+  "repo_url": "https://github.com/binwiederhier/ntfy",
+  "docs_folder": "docs",
+  "window": {
+    "kind": "commit",
+    "base": "2ad0802b65d6b6c005d58eda238f1fbf5d410ac4",
+    "head": "eed233a793baa67925744256d06481f84e8ea122"
+  },
+  "docs_ref": "f2a23b1d3838372b70a6cadb0f0c236775d11269",
+  "generated_at": "2026-11-29T06:34:12+00:00",
+  "notes": [],
+  "findings": []
+}

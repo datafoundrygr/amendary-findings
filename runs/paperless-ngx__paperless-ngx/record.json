@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "repo": "paperless-ngx/paperless-ngx",
+  "repo_url": "https://github.com/paperless-ngx/paperless-ngx",
+  "docs_folder": "docs",
+  "default_branch": "dev",
+  "window": {
+    "kind": "commit",
+    "base": "19fdc3b815cdcaf0ad869557c45c27ef7d2215b3",
+    "head": "53d9aa34a1dac2a85f3f7b1f1aef4acc63a93508"
+  },
+  "docs_ref": "0cb56c49bbcabe0a49c168dbe2859aaec014e7e4",
+  "docs_ref_source": "default branch head at run start",
+  "command": "uv run python scripts/public_findings.py --yes --repo paperless-ngx/paperless-ngx --commit 53d9aa34a1dac2a85f3f7b1f1aef4acc63a93508 --max-units 40 --max-pages 150 --fallback-commits 30 --max-usd 4.0",
+  "rerun_command": "uv run python scripts/public_findings.py --repo paperless-ngx/paperless-ngx --docs-ref 0cb56c49bbcabe0a49c168dbe2859aaec014e7e4 --yes --commit 53d9aa34a1dac2a85f3f7b1f1aef4acc63a93508",
+  "amendary": {
+    "git_sha": "9acfaaac97c31a5f23d26610f30bd504024b720b",
+    "dirty": true
+  },
+  "models": {
+    "summary": "claude-sonnet-5-5",
+    "claim_extraction": "claude-sonnet-5-5",
+    "matcher": "claude-haiku-5-5",
+    "drafter": "claude-sonnet-5-5",
+    "content_review": "claude-sonnet-5-5"
+  },
+  "models_billed": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "prompt_versions": {
+    "PROMPT_VERSION": "2026-11-29.1",
+    "FULL_EVIDENCE_VERSION": "2026-10-11.1"
+  },
+  "limits": {
+    "max_units": 40,
+    "max_pages": 150,
+    "max_usd": 4.0,
+    "fallback_commits": 30,
+    "flag_confidence_threshold": 0.7
+  },
+  "started_at": "2026-11-29T05:49:01+00:00",
+  "finished_at": "2026-11-29T05:53:16+00:00",
+  "spend_usd": 1.5797,
+  "pages_read": [
+    "docs/administration.md",
+    "docs/advanced_usage.md",
+    "docs/api.md",
+    "docs/changelog.md",
+    "docs/configuration.md",
+    "docs/development.md",
+    "docs/faq.md",
+    "docs/index.md",
+    "docs/migration-v3.md",
+    "docs/setup.md",
+    "docs/troubleshooting.md",
+    "docs/usage.md"
+  ],
+  "pages_without_claims": [],
+  "notes": [],
+  "units": [
+    {
+      "commit_sha": "53d9aa34a1dac2a85f3f7b1f1aef4acc63a93508",
+      "commit_title": "FIx: make config view permissions consistent (#14709)",
+      "status": "drafted",
+      "detail": ""
+    }
+  ],
+  "units_drafted": 1,
+  "items": [
+    {
+      "outcome": "drafter_found_nothing",
+      "commit_sha": "53d9aa34a1dac2a85f3f7b1f1aef4acc63a93508",
+      "commit_title": "FIx: make config view permissions consistent (#14709)",
+      "doc_path": "docs/configuration.md",
+      "reason": "drafter found nothing",
+      "details": {
+        "is_relevant": false,
+        "confidence": 0.3,
+        "drafter_output": {
+          "stale_quote": null,
+          "suggested_edit": null,
+          "edit_kind": "replace",
+          "findings": []
+        }
+      },
+      "in_findings": false,
+      "discard_reason": null
+    }
+  ],
+  "counts": {
+    "kept": 0,
+    "held": 0,
+    "dropped_by_keep_rule": 0,
+    "drafter_found_nothing": 1,
+    "error": 0
+  },
+  "findings_count": 0
+}

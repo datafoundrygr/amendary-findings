@@ -1,0 +1,33 @@
+{
+  "repo": "sissbruecker/linkding",
+  "repo_url": "https://github.com/sissbruecker/linkding",
+  "docs_folder": "docs/src/content/docs",
+  "window": {
+    "kind": "commit",
+    "base": "22a1fc80ad2610b44a804418ed8e405673161c08",
+    "head": "25470edb2c7e1acee84ba9c6eaaf5117c5c7f6a7"
+  },
+  "docs_ref": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "generated_at": "2026-11-29T06:30:11+00:00",
+  "notes": [],
+  "findings": [
+    {
+      "doc_path": "docs/src/content/docs/options.md",
+      "doc_url": "https://github.com/sissbruecker/linkding/blob/27b7303baf41bb28babc610ac8eaa486e1ddfab5/docs/src/content/docs/options.md",
+      "wrong_sentence": "Defaults to 60 seconds; on lower-powered hardware you may need to increase this value.",
+      "proposed_sentence": "Defaults to 120 seconds; on lower-powered hardware you may need to increase this value.",
+      "old_value": "60",
+      "new_value": "120",
+      "commit": {
+        "sha": "25470edb2c7e1acee84ba9c6eaaf5117c5c7f6a7",
+        "url": "https://github.com/sissbruecker/linkding/commit/25470edb2c7e1acee84ba9c6eaaf5117c5c7f6a7",
+        "title": "Remove ads and cookie banners from HTML snapshots (#695)"
+      },
+      "evidence_lines": [
+        "siteroot/settings/base.py",
+        "- LD_SINGLEFILE_TIMEOUT_SEC = float(os.getenv(\"LD_SINGLEFILE_TIMEOUT_SEC\", 60))",
+        "+ LD_SINGLEFILE_TIMEOUT_SEC = float(os.getenv(\"LD_SINGLEFILE_TIMEOUT_SEC\", 120))"
+      ]
+    }
+  ]
+}
