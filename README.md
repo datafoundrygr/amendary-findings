@@ -20,7 +20,7 @@ Each run checked one landed commit against the project's docs as they were on th
 
 ## How these were chosen
 
-We searched recent history (last 90 days) of popular projects by hand for commits that left a docs page wrong, then ran Amendary on each of those commits. So this is a set of known problems, not a random sample, and it says nothing about how often Amendary finds drift it was not pointed at.
+We picked these commits by hand because each one left a docs page wrong, then ran Amendary on each of them. Five come from the last 90 days of popular projects. Two are older test cases: linkding (April 2024) and ntfy (February 2022). So this is a set of known problems, not a random sample, and it says nothing about how often Amendary finds drift it was not pointed at.
 
 ## What is in each run folder
 
